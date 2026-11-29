@@ -5629,9 +5629,9 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
-                "proprietary/odm/lib/liblvimfs.so",
+                "proprietary/odm/lib64/liblvimfs.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -5642,7 +5642,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     device_specific: true,
 }
@@ -5654,21 +5654,21 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
-                "proprietary/odm/lib/liblvimfs_wrapper.so",
+                "proprietary/odm/lib64/liblvimfs_wrapper.so",
             ],
             shared_libs: [
-                "libdl",
                 "liblvimfs",
                 "liblog",
                 "libc",
                 "libm",
                 "libstdc++_vendor",
+                "libdl",
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     device_specific: true,
 }
@@ -5680,9 +5680,9 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
-                "proprietary/odm/lib/libnightvision.so",
+                "proprietary/odm/lib64/libnightvision.so",
             ],
             shared_libs: [
                 "liblog",
@@ -5694,7 +5694,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     device_specific: true,
 }
